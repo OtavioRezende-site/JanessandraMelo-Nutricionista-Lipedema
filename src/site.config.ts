@@ -378,7 +378,7 @@ export const siteConfig: SiteConfig = {
       href: '#areas',
     },
     videos: {
-      enabled: true,
+      enabled: false,
       concept:
         'Mulher pedalando em trilha verde ao ar livre — movimento leve e bem-estar no dia a dia.',
       desktop: {
