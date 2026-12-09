@@ -1,6 +1,3 @@
-import heroCoverDesktopImg from './assets/images/hero_cover_desktop_1796673682403.jpg';
-import heroCoverMobileImg from './assets/images/hero_cover_mobile_clean_1796673695975.jpg';
-import portraitMarinaImg from './assets/images/portrait_marina_duarte_1796668998562.jpg';
 import areaClinicaImg from './assets/images/area_nutricao_clinica_1796674476866.jpg';
 import areaEsportivaImg from './assets/images/area_nutricao_esportiva_1796674476977.jpg';
 import areaOrganizacaoImg from './assets/images/hero_nutrition_editorial_1796668997777.jpg';
@@ -314,53 +311,53 @@ export function buildWhatsAppUrl(rawNumber: string, message?: string): string {
 
 export const siteConfig: SiteConfig = {
   professional: {
-    name: 'Marina Duarte',
-    shortName: 'Marina Duarte',
-    title: 'Nutricionista Clínica e Esportiva',
-    registration: '',
-    cityTag: 'Atendimento Presencial e Online',
+    name: 'Janessandra Melo',
+    shortName: 'Janessandra Melo',
+    title: 'Nutricionista — Lipedema',
+    registration: 'CRN9 18722',
+    cityTag: 'Atendimento presencial e online',
     bio: {
       eyebrow: 'Apresentação',
-      heading: 'Conheça Marina Duarte',
-      lead: 'Um olhar técnico e acolhedor para que a alimentação dialogue com a sua vida real.',
+      heading: 'Conheça Janessandra Melo',
+      lead: 'Nutricionista referência em lipedema e criadora do Método Corpo Leve — com escuta, ciência e uma rotina possível, sem terrorismo nutricional.',
       paragraphs: [
-        'O trabalho de Marina Duarte parte do entendimento de que cada pessoa carrega uma rotina única de horários, responsabilidades, treinos e preferências à mesa. O cuidado individualizado começa por escutar esse contexto antes de qualquer prescrição.',
-        'Mais do que seguir listas rígidas, a proposta busca construir uma relação mais tranquila, consciente e sustentável com a comida — unindo atenção clínica às demandas práticas do dia a dia.',
+        'Janessandra Melo é nutricionista (CRN9 18722) e referência em nutrição para lipedema. Ela convive com o lipedema no dia a dia e criou o Método Corpo Leve para acompanhar mulheres que sentem dor, inchaço e a sensação de pernas pesadas.',
+        'O acompanhamento olha para a sua rotina, para os sinais do seu corpo e para a sua relação com o espelho — com um plano alimentar pensado para a sua vida real, sem dietas impossíveis e sem culpa.',
       ],
       pillars: [
         {
           label: 'Escuta individualizada',
-          description: 'Atenção ao histórico alimentar, rotina de descanso, sinais do corpo e preferências.',
+          description: 'Atenção à sua rotina, aos sinais do lipedema e à sua relação com a comida e com o espelho.',
         },
         {
-          label: 'Possibilidade prática',
-          description: 'Caminhos pensados para funcionar em casa, no trabalho e na prática esportiva.',
+          label: 'Método Corpo Leve',
+          description: 'Método próprio, criado por Janessandra a partir da vivência com o lipedema.',
         },
         {
-          label: 'Relação com a comida',
-          description: 'Orientação equilibrada, sem extremismos e com clareza para escolher com autonomia.',
+          label: 'Rotina possível',
+          description: 'Pequenas mudanças que cabem no seu dia a dia, com ciência e sem terrorismo nutricional.',
         },
       ],
     },
     portrait: {
-      src: portraitMarinaImg,
-      alt: 'Retrato vertical ilustrativo da personagem demonstrativa Marina Duarte em ambiente claro de consultório.',
-      objectPosition: '50% 18%',
-      caption: 'Imagem ilustrativa da personagem demonstrativa Marina Duarte.',
+      src: 'https://scontent-gig4-1.cdninstagram.com/v/t51.82787-19/810699993_18627724537063690_1699376613235598825_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GNlMUjAKaQEY0S1CAOmlg6sGZpUXbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=BCEfNcGJ9WUQ7kNvwG6w8ep&_nc_oc=AdpBvj7kk2qvhJc-a3gM96svXvwDxV1b6-noxi5qA2YWcYv-uNjXhoOjV3tkF_3XVPAsR428OkLV--plPejrYgMZ&_nc_zt=24&_nc_ht=scontent-gig4-1.cdninstagram.com&_nc_gid=W5N7ru7_jjgS4976jJOwqQ&_nc_ss=7b7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVt2mdyVn6PAmJkys9VOOWGJRy5jcKe6-vIJXHJxlRO9w&oe=6B1F25A5',
+      alt: 'Retrato de Janessandra Melo, nutricionista, sorrindo em seu consultório.',
+      objectPosition: '50% 20%',
+      caption: 'Janessandra Melo · Nutricionista — CRN9 18722',
     },
   },
   brand: {
     logo: {
-      wordmark: 'Marina Duarte',
-      monogram: 'MD',
-      descriptor: 'Nutricionista Clínica e Esportiva',
+      wordmark: 'Janessandra Melo',
+      monogram: 'JM',
+      descriptor: 'Nutricionista — Lipedema',
     },
     colors: {
-      warmWhite: '#F7F5EF',
-      deepGreen: '#183D32',
-      supportSand: '#B6A58A',
-      darkText: '#202A25',
-      lightGreen: '#E6EDE6',
+      warmWhite: '#FBF5F0',
+      deepGreen: '#C74A33',
+      supportSand: '#EFB9A0',
+      darkText: '#2B1D18',
+      lightGreen: '#F9E8DF',
     },
     fonts: {
       serif: '"Cormorant Garamond", Georgia, serif',
@@ -368,40 +365,42 @@ export const siteConfig: SiteConfig = {
     },
   },
   hero: {
-    identification: 'Marina Duarte • Nutricionista Clínica e Esportiva',
-    headline: 'Uma alimentação que faz sentido para a sua vida.',
+    identification: 'Janessandra Melo • Nutricionista — Lipedema',
+    headline: 'Menos dor e inchaço, mais paz com o espelho.',
     subheadline:
-      'Acompanhamento nutricional personalizado para cuidar da sua saúde, respeitando sua rotina e seus objetivos.',
+      'Acompanhamento nutricional para quem vive com lipedema — com o Método Corpo Leve, criado por Janessandra Melo, nutricionista (CRN9 18722).',
     primaryCta: {
-      label: 'Agendar minha consulta',
+      label: 'Quero conversar no WhatsApp',
       href: '#pre-contato',
     },
     secondaryCta: {
-      label: 'Conheça o acompanhamento',
-      href: '#etapas',
+      label: 'Conheça o Método Corpo Leve',
+      href: '#areas',
     },
     videos: {
       enabled: true,
       concept:
-        'Vídeo realista de atendimento nutricional, escuta e planejamento alimentar em consultório.',
+        'Mulher pedalando em trilha verde ao ar livre — movimento leve e bem-estar no dia a dia.',
       desktop: {
-        mp4Url: './assets/aistudio/V_deo_Tecnologia_Desktop_16_9_-_30s_5884b30e.mp4',
+        mp4Url: 'https://videos.pexels.com/video-files/11379214/11379214-hd_1920_1080_25fps.mp4',
         webmUrl: '',
         aspectRatio: '16:9',
       },
       mobile: {
-        mp4Url: './assets/aistudio/V_deo_Tecnologia_Mobile_9_16_-_30s_be8c06fd.mp4',
+        mp4Url: 'https://videos.pexels.com/video-files/38796390/38796390-hd_1080_1920_25fps.mp4',
         webmUrl: '',
         aspectRatio: '9:16',
       },
     },
     covers: {
-      desktopSrc: heroCoverDesktopImg,
+      desktopSrc:
+        'https://images.pexels.com/photos/34663451/pexels-photo-34663451.jpeg?auto=compress&cs=tinysrgb&w=1920',
       desktopAlt:
-        'Imagem ilustrativa de Marina Duarte em mesa de atendimento nutricional iluminada por luz natural.',
-      mobileSrc: heroCoverMobileImg,
+        'Mulher de capacete e óculos pedalando em trilha verde sob luz natural.',
+      mobileSrc:
+        'https://images.pexels.com/photos/21424797/pexels-photo-21424797.jpeg?auto=compress&cs=tinysrgb&w=1080',
       mobileAlt:
-        'Retrato vertical ilustrativo de Marina Duarte em ambiente acolhedor de atendimento.',
+        'Mulher de capacete pedalando em rua arborizada com flores.',
     },
     framing: {
       desktopObjectPosition: '50% 45%',
@@ -411,22 +410,22 @@ export const siteConfig: SiteConfig = {
   content: {
     areas: {
       eyebrow: 'Áreas de atuação',
-      title: 'Frentes de cuidado pensadas para diferentes momentos.',
+      title: 'Cuidado pensado para quem vive com lipedema.',
       subtitle:
-        'Selecione uma área para conhecer o foco das orientações e como o planejamento se adapta a cada demanda.',
+        'Conheça as frentes do acompanhamento e como o plano se adapta à sua rotina.',
       items: [
         {
-          id: 'nutricao-clinica',
+          id: 'nutricao-lipedema',
           number: '01',
-          title: 'Nutrição clínica',
+          title: 'Nutrição para lipedema',
           shortDescription:
-            'Cuidado alimentar direcionado ao equilíbrio do organismo, exames e saúde cotidiana.',
+            'Acompanhamento nutricional para quem convive com lipedema, com foco em menos dor e inchaço e mais leveza no dia a dia.',
           details:
-            'Avaliação cuidadosa de sintomas, histórico familiar, marcadores laboratoriais e hábitos diários para estruturar orientações alimentares compatíveis com a promoção da saúde e bem-estar geral.',
+            'O acompanhamento parte da escuta da sua rotina e dos sinais do lipedema para organizar uma alimentação possível — com atenção a dor, inchaço, sensação de pernas pesadas e à sua relação com o espelho.',
           focusPoints: [
-            'Leitura integrada do contexto clínico e alimentar',
-            'Ajustes graduais respeitando tolerâncias individuais',
-            'Atenção à qualidade nutricional das refeições',
+            'Dor e inchaço nas pernas',
+            'Sensação de pernas pesadas',
+            'Rotina alimentar possível, sem terrorismo nutricional',
           ],
           image: {
             src: areaClinicaImg,
@@ -435,17 +434,17 @@ export const siteConfig: SiteConfig = {
           },
         },
         {
-          id: 'nutricao-esportiva',
+          id: 'metodo-corpo-leve',
           number: '02',
-          title: 'Nutrição esportiva',
+          title: 'Método Corpo Leve',
           shortDescription:
-            'Estratégia de energia, hidratação e recuperação alinhada à sua modalidade e rotina de treinos.',
+            'O método criado por Janessandra para organizar a rotina de quem vive com lipedema — com passos claros e acompanhamento próximo.',
           details:
-            'Organização da alimentação antes, durante e após as sessões de exercício para apoiar disposição, constância e recuperação física de praticantes recreativos ou regulares.',
+            'O Método Corpo Leve organiza a rotina alimentar em passos possíveis para o dia a dia, com acompanhamento próximo e ajustes ao longo do processo. É o método próprio de Janessandra, criado a partir da sua vivência com o lipedema.',
           focusPoints: [
-            'Distribuição energética de acordo com os horários de treino',
-            'Atenção à hidratação e recuperação entre sessões',
-            'Planejamento realista para dias de treino e descanso',
+            'Método próprio, criado para o lipedema',
+            'Passos claros para o dia a dia',
+            'Acompanhamento próximo e contínuo',
           ],
           image: {
             src: areaEsportivaImg,
@@ -454,17 +453,17 @@ export const siteConfig: SiteConfig = {
           },
         },
         {
-          id: 'organizacao-alimentar',
+          id: 'bem-estar-autoestima',
           number: '03',
-          title: 'Organização alimentar',
+          title: 'Bem-estar e autoestima',
           shortDescription:
-            'Estrutura prática para compras, cardápio da semana e refeições fora de casa sem rigidez.',
+            'Cuidar da alimentação também é cuidar da relação com o próprio corpo — com acolhimento, sem culpa e com metas que fazem sentido.',
           details:
-            'Construção de combinações simples, listas de equivalências e estratégias de preparo que tornam possível manter constância mesmo em semanas corridas ou viagens.',
+            'O acompanhamento inclui o olhar para a relação com o espelho e com a comida: pequenas mudanças de rotina, mais disposição no dia a dia e um cuidado que respeita o seu momento.',
           focusPoints: [
-            'Listas de substituições claras para variar sem complicação',
-            'Roteiro prático para compras e pré-preparo semanal',
-            'Flexibilidade para compromissos sociais e trabalho',
+            'Relação com o espelho',
+            'Energia e disposição no dia a dia',
+            'Autocuidado sem culpa',
           ],
           image: {
             src: areaOrganizacaoImg,
@@ -476,41 +475,41 @@ export const siteConfig: SiteConfig = {
     },
     steps: {
       eyebrow: 'Como funciona',
-      title: 'Quatro etapas que organizam todo o acompanhamento.',
+      title: 'Quatro etapas do primeiro contato ao acompanhamento.',
       subtitle:
-        'Um processo transparente, conduzido com calma para que você entenda o porquê de cada escolha desde o início.',
+        'Um processo claro, conduzido com calma para você entender cada passo.',
       items: [
         {
           step: '01',
           title: 'Primeiro contato',
           description:
-            'Alinhamento inicial pelo pré-contato para entender seu objetivo, preferência de formato e disponibilidade de horário.',
+            'Você chama no WhatsApp e conta o que está sentindo. A gente combina o melhor formato para você começar.',
         },
         {
           step: '02',
-          title: 'Consulta e compreensão da rotina',
+          title: 'Consulta e escuta',
           description:
-            'Conversa atenta sobre hábitos, horários de refeições, prática física, preferências e histórico clínico.',
+            'Na consulta, Janessandra entende a sua rotina, os sinais do lipedema e a sua relação com a alimentação.',
         },
         {
           step: '03',
-          title: 'Planejamento alimentar',
+          title: 'Plano do Método Corpo Leve',
           description:
-            'Elaboração de um plano individualizado com opções factíveis, equivalências e orientações diretas ao seu dia a dia.',
+            'Você recebe um plano alimentar pensado para a sua vida real, com passos claros e possíveis de manter.',
         },
         {
           step: '04',
           title: 'Acompanhamento e ajustes',
           description:
-            'Revisão periódica para avaliar como o plano funcionou na prática e recalibrar o que for necessário.',
+            'Nos retornos, o plano é ajustado à sua evolução — com apoio contínuo, sem culpa e sem terrorismo nutricional.',
         },
       ],
     },
     differentials: {
       eyebrow: 'Diferenciais',
-      title: 'Cuidado próximo, sem fórmulas prontas.',
+      title: 'Cuidado próximo, feito para a sua vida real.',
       subtitle:
-        'Cada decisão dentro da consulta prioriza viabilidade e respeito ao seu momento atual.',
+        'Nada de fórmulas prontas: o plano nasce da sua rotina e do seu momento.',
       image: {
         src: diferenciaisImg,
         alt: 'Refeição natural colorida servida em prato de cerâmica sobre pedra clara sob luz suave.',
@@ -519,29 +518,29 @@ export const siteConfig: SiteConfig = {
       items: [
         {
           number: '01',
-          title: 'Planejamento que considera a rotina',
+          title: 'Quem acompanha vive o lipedema',
           description:
-            'Horários de deslocamento, refeições em família, treinos e preferências reais guiam a estrutura do plano desde o primeiro rascunho.',
+            'Janessandra convive com o lipedema todos os dias — e criou o Método Corpo Leve a partir dessa vivência, com a escuta de quem entende o que você sente.',
         },
         {
           number: '02',
-          title: 'Orientações claras e aplicáveis',
+          title: 'Método próprio, não um plano genérico',
           description:
-            'Em vez de recomendações abstratas, você recebe exemplos concretos de combinações e trocas simples para o cotidiano.',
+            'O acompanhamento segue o Método Corpo Leve, com passos claros organizados para a rotina de quem vive com lipedema.',
         },
         {
           number: '03',
-          title: 'Acompanhamento individualizado',
+          title: 'Acompanhamento próximo e contínuo',
           description:
-            'Os encontros observam como você se adapta às mudanças propostas, ajustando o caminho no ritmo possível para você.',
+            'Consultas online e presenciais, com retornos e ajustes ao longo do processo — você não caminha sozinha.',
         },
       ],
     },
     modalities: {
       eyebrow: 'Atendimento',
-      title: 'Presencial e online, adaptados ao seu dia.',
+      title: 'Presencial e online, do jeito que cabe na sua rotina.',
       subtitle:
-        'Duas formas de atendimento configuráveis para acompanhar a sua preferência de deslocamento e agenda.',
+        'Escolha o formato que funciona para você — o cuidado é o mesmo.',
       items: [
         {
           id: 'presencial',
@@ -549,7 +548,7 @@ export const siteConfig: SiteConfig = {
           label: 'Encontro em consultório',
           title: 'Atendimento presencial',
           description:
-            'Consulta realizada pessoalmente em ambiente acolhedor e reservado, permitindo conversa aprofundada e acompanhamento presencial conforme a necessidade.',
+            'Consulta realizada pessoalmente, em consultório, com escuta e acompanhamento próximo. Endereço e horários confirmados no WhatsApp.',
           ctaLabel: 'Tenho interesse no presencial',
           image: {
             src: modalidadePresencialImg,
@@ -563,7 +562,7 @@ export const siteConfig: SiteConfig = {
           label: 'Videochamada de onde estiver',
           title: 'Atendimento online',
           description:
-            'Encontro por vídeo com a mesma escuta clínica e atenção à rotina, ideal para quem busca praticidade sem abrir mão de um plano individualizado.',
+            'Encontro por vídeo com a mesma escuta e atenção à rotina, ideal para quem busca praticidade sem abrir mão de um plano individualizado.',
           ctaLabel: 'Tenho interesse no online',
           image: {
             src: modalidadeOnlineImg,
@@ -575,102 +574,13 @@ export const siteConfig: SiteConfig = {
     },
     plans: {
       eyebrow: 'Planos de acompanhamento',
-      title: 'Três formatos para o seu momento de cuidado.',
+      title: 'Valores informados no WhatsApp.',
       subtitle:
-        'Compare o que está incluído em cada etapa — do planejamento inicial ao suporte continuado.',
+        'Os formatos e valores são combinados diretamente com a Janessandra, de acordo com o acompanhamento escolhido.',
       illustrativeNote:
-        'Valores, nomenclaturas e benefícios exibidos em caráter ilustrativo para demonstração, totalmente configuráveis conforme cada atendimento.',
-      featureCatalog: [
-        {
-          id: 'avaliacao-completa',
-          label: 'Consulta detalhada de rotina, saúde e objetivos',
-        },
-        {
-          id: 'plano-individualizado',
-          label: 'Plano alimentar individualizado com substituições',
-        },
-        {
-          id: 'guia-organizacao',
-          label: 'Guia prático de compras e organização semanal',
-        },
-        {
-          id: 'material-digital',
-          label: 'Material digital de apoio após a consulta',
-        },
-        {
-          id: 'retorno-ajustes',
-          label: 'Consultas de retorno para revisão e ajustes',
-        },
-        {
-          id: 'canal-duvidas',
-          label: 'Canal de dúvidas entre consultas em dias úteis',
-        },
-        {
-          id: 'estrategia-treinos',
-          label: 'Estratégia nutricional periódica alinhada aos treinos',
-        },
-        {
-          id: 'readequacoes-ciclo',
-          label: 'Readequações contínuas ao longo de todo o ciclo',
-        },
-      ],
-      items: [
-        {
-          id: 'acompanhamento-inicial',
-          name: 'Acompanhamento Inicial',
-          purpose: 'Ponto de partida',
-          price: 'R$ 290',
-          priceNote: 'Valor ilustrativo · consulta única',
-          description:
-            'Indicado para mapear sua rotina atual, estruturar as primeiras escolhas e sair com um planejamento claro e aplicável.',
-          includedFeatureIds: [
-            'avaliacao-completa',
-            'plano-individualizado',
-            'guia-organizacao',
-            'material-digital',
-          ],
-          ctaLabel: 'Escolher plano Inicial',
-        },
-        {
-          id: 'acompanhamento-intermediario',
-          name: 'Acompanhamento Intermediário',
-          purpose: 'Consolidação prática',
-          price: 'R$ 690',
-          priceNote: 'Valor ilustrativo · ciclo bimestral',
-          description:
-            'Pensado para acompanhar sua adaptação ao plano inicial, revisar dificuldades do cotidiano e calibrar estratégias.',
-          includedFeatureIds: [
-            'avaliacao-completa',
-            'plano-individualizado',
-            'guia-organizacao',
-            'material-digital',
-            'retorno-ajustes',
-            'canal-duvidas',
-          ],
-          ctaLabel: 'Escolher plano Intermediário',
-        },
-        {
-          id: 'acompanhamento-avancado',
-          name: 'Acompanhamento Avançado',
-          purpose: 'Suporte completo em ciclos',
-          price: 'R$ 1.190',
-          priceNote: 'Valor ilustrativo · ciclo trimestral',
-          description:
-            'Voltado a quem busca evolução contínua, ajustes recorrentes de rotina ou treinos e suporte próximo em todas as fases.',
-          highlight: true,
-          includedFeatureIds: [
-            'avaliacao-completa',
-            'plano-individualizado',
-            'guia-organizacao',
-            'material-digital',
-            'retorno-ajustes',
-            'canal-duvidas',
-            'estrategia-treinos',
-            'readequacoes-ciclo',
-          ],
-          ctaLabel: 'Escolher plano Avançado',
-        },
-      ],
+        'Nenhum valor é exibido nesta prévia: os formatos e valores são informados no WhatsApp.',
+      featureCatalog: [],
+      items: [],
     },
     testimonials: {
       eyebrow: 'Depoimentos',
@@ -681,18 +591,18 @@ export const siteConfig: SiteConfig = {
     },
     preContact: {
       eyebrow: 'Pré-contato',
-      title: 'Prepare seu pedido de agendamento em três passos.',
+      title: 'Vamos conversar sobre o seu momento?',
       subtitle:
-        'Responda às três perguntas rápidas para organizar sua mensagem antes de conversar.',
+        'Responda às três perguntas rápidas para organizar sua mensagem antes de chamar no WhatsApp.',
       stepTitles: [
         'Qual é o principal objetivo do contato?',
         'Qual modalidade você prefere?',
         'Qual é o melhor período para retorno?',
       ],
       objectives: [
-        'Nutrição clínica',
-        'Nutrição esportiva',
-        'Organização alimentar',
+        'Nutrição para lipedema',
+        'Método Corpo Leve',
+        'Acompanhamento nutricional',
         'Outro objetivo',
       ],
       modalityOptions: [
@@ -701,8 +611,7 @@ export const siteConfig: SiteConfig = {
         'Ainda estou avaliando',
       ],
       periodOptions: ['Manhã', 'Tarde', 'Início da noite'],
-      demoNotice:
-        'Modo demonstrativo ativo: a mensagem abaixo é uma prévia ilustrativa e nenhuma informação é enviada.',
+      demoNotice: '',
       labels: {
         back: 'Voltar',
         next: 'Avançar',
@@ -720,70 +629,69 @@ export const siteConfig: SiteConfig = {
     },
     faq: {
       eyebrow: 'Dúvidas frequentes',
-      title: 'Perguntas sobre o atendimento.',
+      title: 'Perguntas sobre o acompanhamento.',
       subtitle:
-        'Esclarecimentos diretos sobre o funcionamento da consulta, o formato online e a organização inicial.',
+        'Respostas diretas sobre a consulta, o formato online e o Método Corpo Leve.',
       items: [
         {
           question: 'Como funciona a primeira consulta?',
           answer:
-            'O encontro começa com uma conversa detalhada sobre sua rotina, preferências alimentares, horários, histórico de saúde e prática de exercícios. A partir dessa escuta, construímos juntos um planejamento compatível com a sua realidade.',
+            'A primeira consulta é uma conversa: Janessandra escuta a sua história, entende a sua rotina e os sinais do lipedema e, a partir disso, constrói o plano com você.',
         },
         {
-          question: 'Como acontece o atendimento online?',
+          question: 'O atendimento online funciona para quem tem lipedema?',
           answer:
-            'A consulta é realizada por videochamada em horário reservado, com o mesmo tempo de escuta e cuidado do atendimento presencial. Todo o material de orientação é compartilhado em formato digital de fácil leitura.',
+            'Sim. As consultas online têm o mesmo cuidado do presencial e são uma opção para quem não pode ir ao consultório. O formato é combinado no WhatsApp.',
         },
         {
           question: 'Preciso seguir um cardápio fechado todos os dias?',
           answer:
-            'Não. A proposta prioriza combinações flexíveis e listas de substituições claras, para que você saiba adaptar refeições em dias atípicos, compromissos fora de casa ou variações de rotina.',
+            'Não. O plano é montado para a sua vida real, com alimentos e uma rotina que você consegue manter — sem terrorismo nutricional.',
         },
         {
-          question: 'Como solicito o agendamento de um horário?',
+          question: 'Como agendo um horário?',
           answer:
-            'Você pode usar o fluxo de pré-contato nesta página para organizar seu objetivo, preferência de modalidade e melhor período, facilitando a confirmação dos horários disponíveis.',
+            'É só chamar no WhatsApp (32) 99958-5163. Você conta o seu objetivo e combina o melhor dia, horário e formato de atendimento.',
         },
       ],
     },
     finalCta: {
       eyebrow: 'Próximo passo',
-      title: 'Quer conversar sobre o seu momento e conhecer o acompanhamento?',
+      title: 'Quer viver com menos dor e inchaço — e mais paz com o espelho?',
       subtitle:
-        'Organize seu contato inicial de forma simples para alinhar modalidade e disponibilidade de agenda.',
-      ctaLabel: 'Agendar minha consulta',
+        'Chame no WhatsApp e comece a conversa sobre o acompanhamento para lipedema.',
+      ctaLabel: 'Chamar no WhatsApp',
       href: '#pre-contato',
     },
   },
   contact: {
     whatsapp: {
-      number: '',
-      display: 'WhatsApp configurável para atendimento',
+      number: '5532999585163',
+      display: '(32) 99958-5163',
       defaultMessage:
-        'Olá, gostaria de consultar informações sobre agendamento nutricional.',
-      baseUrl: '',
+        'Olá, Janessandra! Vim pelo seu site e quero saber mais sobre o acompanhamento para lipedema.',
+      baseUrl: 'https://wa.me/5532999585163',
     },
     instagram: {
-      handle: 'Perfil configurável no Instagram',
-      url: '',
+      handle: '@janemelonutricionista',
+      url: 'https://www.instagram.com/janemelonutricionista/',
     },
     email: {
-      address: 'contato@exemplo-demonstrativo.br',
-      mailto: 'mailto:contato@exemplo-demonstrativo.br',
+      address: '',
+      mailto: '',
     },
-    hours: 'Horários de atendimento configuráveis',
+    hours: 'Horários combinados no WhatsApp',
   },
   location: {
     eyebrow: 'Localização',
     title: 'Espaço de atendimento presencial.',
     subtitle:
-      'Estrutura preparada para exibir endereço completo, fotografia do local, mapa interativo e links de rota quando configurados.',
+      'O endereço do consultório é confirmado no WhatsApp, junto com os horários disponíveis.',
     addressConfirmed: false,
-    demoTitle: 'Localização demonstrativa — endereço configurável',
+    demoTitle: 'Endereço confirmado no WhatsApp',
     demoSubtitle:
-      'No ambiente demonstrativo, nenhum endereço real é atribuído. Ao personalizar este modelo, insira aqui o endereço confirmado do consultório para ativar o mapa e as rotas.',
-    demoMapLabel:
-      'Mapa interativo do Google Maps (visualização regional demonstrativa até a confirmação do endereço)',
+      'O endereço do consultório e os horários são confirmados diretamente com a Janessandra no WhatsApp.',
+    demoMapLabel: 'Mapa disponível após a confirmação do endereço',
     clinicName: '',
     address: {
       street: '',
@@ -818,15 +726,12 @@ export const siteConfig: SiteConfig = {
     ],
   },
   settings: {
-    demoMode: true,
-    demoNotice: 'Projeto demonstrativo. Profissional e conteúdo ilustrativos.',
+    demoMode: false,
+    demoNotice: '',
     demoActionNotices: {
-      whatsapp:
-        'Modo demonstrativo: nenhum número real foi vinculado. Quando configurado, este botão abrirá o WhatsApp com a mensagem contextual.',
-      instagram:
-        'Modo demonstrativo: nenhum perfil real foi vinculado. Quando configurado, este botão abrirá o Instagram da profissional.',
-      maps:
-        'Modo demonstrativo: nenhum endereço real foi configurado. Ao informar o endereço do consultório, Google Maps e Waze apontarão para a rota confirmada.',
+      whatsapp: '',
+      instagram: '',
+      maps: '',
     },
     headerCtaLabel: 'Agendar consulta',
     navigation: [
@@ -841,11 +746,11 @@ export const siteConfig: SiteConfig = {
       steps: true,
       differentials: true,
       modalities: true,
-      plans: true,
+      plans: false,
       testimonials: false,
       preContact: true,
       faq: true,
-      location: true,
+      location: false,
       finalCta: true,
     },
   },
