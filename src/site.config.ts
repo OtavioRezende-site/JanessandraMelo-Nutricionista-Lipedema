@@ -4,6 +4,7 @@ import areaOrganizacaoImg from './assets/images/hero_nutrition_editorial_1796668
 import diferenciaisImg from './assets/images/sports_nutrition_flatlay_1796668999341.jpg';
 import modalidadePresencialImg from './assets/images/consultation_space_detail_1796668998855.jpg';
 import modalidadeOnlineImg from './assets/images/modalidade_online_editorial_1796674477885.jpg';
+import retratoJanessandraImg from './assets/images/retrato-janessandra-melo-site.jpg';
 import localizacaoAmbienteImg from './assets/images/localizacao_ambiente_ilustrativo_1796674478036.jpg';
 
 export type SectionKey =
@@ -340,7 +341,7 @@ export const siteConfig: SiteConfig = {
       ],
     },
     portrait: {
-      src: 'https://scontent-gig4-1.cdninstagram.com/v/t51.82787-19/810699993_18627724537063690_1699376613235598825_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GNlMUjAKaQEY0S1CAOmlg6sGZpUXbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=BCEfNcGJ9WUQ7kNvwG6w8ep&_nc_oc=AdpBvj7kk2qvhJc-a3gM96svXvwDxV1b6-noxi5qA2YWcYv-uNjXhoOjV3tkF_3XVPAsR428OkLV--plPejrYgMZ&_nc_zt=24&_nc_ht=scontent-gig4-1.cdninstagram.com&_nc_gid=W5N7ru7_jjgS4976jJOwqQ&_nc_ss=7b7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVt2mdyVn6PAmJkys9VOOWGJRy5jcKe6-vIJXHJxlRO9w&oe=6B1F25A5',
+      src: retratoJanessandraImg,
       alt: 'Retrato de Janessandra Melo, nutricionista, sorrindo em seu consultório.',
       objectPosition: '50% 20%',
       caption: 'Janessandra Melo · Nutricionista — CRN9 18722',
